@@ -1,0 +1,31 @@
+<odoo>
+    <record id="view_tai_san_tree" model="ir.ui.view">
+        <field name="name">tai.san.tree</field>
+        <field name="model">tai.san</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="ma_tai_san"/>
+                <field name="name"/>
+                <field name="gia_tri"/>
+                <field name="tinh_trang"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_tai_san_graph" model="ir.ui.view">
+        <field name="name">tai.san.graph</field>
+        <field name="model">tai.san</field>
+        <field name="arch" type="xml">
+            <graph string="Thống kê Tài sản">
+                <field name="gia_tri" type="sum"/>
+                <field name="tinh_trang" type="row"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="action_tai_san" model="ir.actions.act_window">
+        <field name="name">Quản lý Tài sản</field>
+        <field name="res_model">tai.san</field>
+        <field name="view_mode">tree,form,graph,pivot</field>
+    </record>
+</odoo>

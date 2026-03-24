@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_kiem_ke_tai_san_tree" model="ir.ui.view">
+            <field name="name">kiem.ke.tai.san.tree</field>
+            <field name="model">kiem.ke.tai.san</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="ngay_kiem_ke"/>
+                    <field name="nhan_vien_kiem_ke"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_kiem_ke_tai_san_form" model="ir.ui.view">
+            <field name="name">kiem.ke.tai.san.form</field>
+            <field name="model">kiem.ke.tai.san</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="ngay_kiem_ke"/>
+                            <field name="tai_san_ids"/>
+                            <field name="nhan_vien_kiem_ke"/>
+                            <field name="ghi_chu"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_kiem_ke_tai_san" model="ir.actions.act_window">
+            <field name="name">Kiểm kê Tài sản</field>
+            <field name="res_model">kiem.ke.tai.san</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+    </data>
+</odoo>

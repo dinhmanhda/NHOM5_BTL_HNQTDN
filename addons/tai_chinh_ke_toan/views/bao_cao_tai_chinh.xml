@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_bao_cao_tai_chinh_tree" model="ir.ui.view">
+            <field name="name">bao.cao.tai.chinh.tree</field>
+            <field name="model">bao.cao.tai.chinh</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="loai_bao_cao"/>
+                    <field name="ngay_bao_cao"/>
+                    <field name="nhan_vien_tao"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_bao_cao_tai_chinh_form" model="ir.ui.view">
+            <field name="name">bao.cao.tai.chinh.form</field>
+            <field name="model">bao.cao.tai.chinh</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="loai_bao_cao"/>
+                            <field name="ngay_bao_cao"/>
+                            <field name="noi_dung"/>
+                            <field name="nhan_vien_tao"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_bao_cao_tai_chinh" model="ir.actions.act_window">
+            <field name="name">Báo cáo Tài chính</field>
+            <field name="res_model">bao.cao.tai.chinh</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <record id="view_bao_cao_hdkd_tree" model="ir.ui.view">
+            <field name="name">bao.cao.hd.kd.tree</field>
+            <field name="model">bao.cao.hd.kinh.doanh</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="nam"/>
+                    <field name="thang"/>
+                    <field name="doanh_thu"/>
+                    <field name="chi_phi"/>
+                    <field name="loi_nhuan"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_bao_cao_hdkd_form" model="ir.ui.view">
+            <field name="name">bao.cao.hd.kd.form</field>
+            <field name="model">bao.cao.hd.kinh.doanh</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="nam"/>
+                            <field name="thang"/>
+                            <field name="doanh_thu"/>
+                            <field name="chi_phi"/>
+                            <field name="loi_nhuan" readonly="1"/>
+                            <field name="ghi_chu"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_bao_cao_hdkd" model="ir.actions.act_window">
+            <field name="name">Báo cáo hoạt động kinh doanh</field>
+            <field name="res_model">bao.cao.hd.kinh.doanh</field>
+            <field name="view_mode">tree,form,graph,pivot</field>
+        </record>
+    </data>
+</odoo>

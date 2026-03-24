@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_hoa_don_tree" model="ir.ui.view">
+            <field name="name">hoa.don.tree</field>
+            <field name="model">hoa.don</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="ngay_hoa_don"/>
+                    <field name="khach_hang"/>
+                    <field name="tong_tien"/>
+                    <field name="trang_thai"/>
+                    <field name="nhan_vien_phu_trach"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_hoa_don_form" model="ir.ui.view">
+            <field name="name">hoa.don.form</field>
+            <field name="model">hoa.don</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="ngay_hoa_don"/>
+                            <field name="khach_hang"/>
+                            <field name="tong_tien"/>
+                            <field name="trang_thai"/>
+                            <field name="nhan_vien_phu_trach"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_hoa_don" model="ir.actions.act_window">
+            <field name="name">Hóa đơn</field>
+            <field name="res_model">hoa.don</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+    </data>
+</odoo>

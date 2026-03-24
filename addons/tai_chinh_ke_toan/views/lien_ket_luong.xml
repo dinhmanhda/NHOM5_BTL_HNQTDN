@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_lien_ket_luong_tree" model="ir.ui.view">
+            <field name="name">lien.ket.luong.tree</field>
+            <field name="model">lien.ket.luong</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="nhan_vien"/>
+                    <field name="luong_co_ban"/>
+                    <field name="phu_cap"/>
+                    <field name="thue_tncn"/>
+                    <field name="tong_luong"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_lien_ket_luong_form" model="ir.ui.view">
+            <field name="name">lien.ket.luong.form</field>
+            <field name="model">lien.ket.luong</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="nhan_vien"/>
+                            <field name="tong_luong"/>
+                        </group>
+                        <group>
+                            <field name="luong_co_ban"/>
+                            <field name="phu_cap"/>
+                            <field name="thue_tncn"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_lien_ket_luong" model="ir.actions.act_window">
+            <field name="name">Liên kết Lương</field>
+            <field name="res_model">lien.ket.luong</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+    </data>
+</odoo>

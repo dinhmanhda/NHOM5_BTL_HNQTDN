@@ -1,0 +1,7 @@
+<odoo>
+    <record id="action_dashboard" model="ir.actions.act_window">
+        <field name="name">Bảng điều khiển</field>
+        <field name="res_model">tai.chinh</field>
+        <field name="view_mode">kanban,tree</field>
+    </record>
+</odoo>

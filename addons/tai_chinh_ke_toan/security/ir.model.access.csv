@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_tai_chinh,tai.chinh,model_tai_chinh,base.group_user,1,1,1,1
+access_tai_san,tai.san,model_tai_san,base.group_user,1,1,1,1
+access_hoa_don,hoa.don,model_hoa_don,base.group_user,1,1,1,1
+access_bao_cao_tai_chinh,bao.cao.tai.chinh,model_bao_cao_tai_chinh,base.group_user,1,1,1,1
+access_quan_ly_thue,quan.ly.thue,model_quan_ly_thue,base.group_user,1,1,1,1
+access_lien_ket_luong,lien.ket.luong,model_lien_ket_luong,base.group_user,1,1,1,1
+access_kiem_ke_tai_san,kiem.ke.tai.san,model_kiem_ke_tai_san,base.group_user,1,1,1,1
+access_ngan_sach,ngan.sach,model_ngan_sach,base.group_user,1,1,1,1
+access_thanh_toan,thanh.toan,model_thanh_toan,base.group_user,1,1,1,1
+access_bao_cao_thue,bao.cao.thue,model_bao_cao_thue,base.group_user,1,1,1,1
+access_tich_hop_hr,tich.hop.hr,model_tich_hop_hr,base.group_user,1,1,1,1
+access_bao_cao_hdkd,bao.cao.hd.kinh.doanh,model_bao_cao_hd_kinh_doanh,base.group_user,1,1,1,1

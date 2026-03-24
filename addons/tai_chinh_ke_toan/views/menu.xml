@@ -1,0 +1,39 @@
+<odoo>
+    <menuitem id="menu_finance_root" name="Tài Chính Kế Toán" sequence="1"/>
+
+    <menuitem id="menu_sub_tai_chinh" name="Thu Chi Nội Bộ" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_tai_chinh" sequence="10"/>
+
+    <menuitem id="menu_sub_tai_san" name="Danh Mục Tài Sản" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_tai_san" sequence="20"/>
+
+    <menuitem id="menu_sub_hoa_don" name="Hóa Đơn" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_hoa_don" sequence="30"/>
+
+    <menuitem id="menu_sub_bao_cao_tai_chinh" name="Báo Cáo Tài Chính" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_bao_cao_tai_chinh" sequence="40"/>
+
+    <menuitem id="menu_sub_bao_cao_hdkd" name="Kết quả hoạt động kinh doanh"
+              parent="menu_sub_bao_cao_tai_chinh" action="tai_chinh_ke_toan.action_bao_cao_hdkd" sequence="10"/>
+
+    <menuitem id="menu_sub_quan_ly_thue" name="Quản Lý Thuế" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_quan_ly_thue" sequence="50"/>
+
+    <menuitem id="menu_sub_lien_ket_luong" name="Liên Kết Lương" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_lien_ket_luong" sequence="60"/>
+
+    <menuitem id="menu_sub_kiem_ke_tai_san" name="Kiểm Kê Tài Sản" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_kiem_ke_tai_san" sequence="70"/>
+
+    <menuitem id="menu_sub_ngan_sach" name="Ngân Sách" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_ngan_sach" sequence="80"/>
+
+    <menuitem id="menu_sub_thanh_toan" name="Thanh Toán" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_thanh_toan" sequence="90"/>
+
+    <menuitem id="menu_sub_bao_cao_thue" name="Báo Cáo Thuế" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_bao_cao_thue" sequence="100"/>
+
+    <menuitem id="menu_sub_tich_hop_hr" name="Tích Hợp HR" 
+              parent="menu_finance_root" action="tai_chinh_ke_toan.action_tich_hop_hr" sequence="110"/>
+</odoo>

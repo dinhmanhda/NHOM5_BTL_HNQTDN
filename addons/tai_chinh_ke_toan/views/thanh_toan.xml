@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_thanh_toan_tree" model="ir.ui.view">
+            <field name="name">thanh.toan.tree</field>
+            <field name="model">thanh.toan</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="hoa_don_id"/>
+                    <field name="so_tien_thanh_toan"/>
+                    <field name="ngay_thanh_toan"/>
+                    <field name="phuong_thuc"/>
+                    <field name="nhan_vien_thanh_toan"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_thanh_toan_form" model="ir.ui.view">
+            <field name="name">thanh.toan.form</field>
+            <field name="model">thanh.toan</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="hoa_don_id"/>
+                            <field name="so_tien_thanh_toan"/>
+                            <field name="ngay_thanh_toan"/>
+                            <field name="phuong_thuc"/>
+                            <field name="nhan_vien_thanh_toan"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_thanh_toan" model="ir.actions.act_window">
+            <field name="name">Thanh toán</field>
+            <field name="res_model">thanh.toan</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+    </data>
+</odoo>

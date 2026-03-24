@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_hr_employee_form_extended" model="ir.ui.view">
+            <field name="name">hr.employee.form.extended</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//page[@name='personal_information']" position="after">
+                    <page string="Thông tin Tài chính">
+                        <separator string="Liên kết Lương"/>
+                        <field name="lien_ket_luong_ids" mode="tree">
+                            <tree>
+                                <field name="luong_co_ban"/>
+                                <field name="phu_cap"/>
+                                <field name="thue_tncn"/>
+                                <field name="tong_luong"/>
+                            </tree>
+                        </field>
+                        <separator string="Thông tin Tài chính Tổng hợp"/>
+                        <field name="tich_hop_hr_ids" context="{'default_nhan_vien_id': id}" mode="tree">
+                            <tree>
+                                <field name="name"/>
+                                <field name="thong_tin_tai_chinh"/>
+                            </tree>
+                        </field>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

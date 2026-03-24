@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_tich_hop_hr_tree" model="ir.ui.view">
+            <field name="name">tich.hop.hr.tree</field>
+            <field name="model">tich.hop.hr</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="nhan_vien_id"/>
+                    <field name="thong_tin_tai_chinh"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_tich_hop_hr_form" model="ir.ui.view">
+            <field name="name">tich.hop.hr.form</field>
+            <field name="model">tich.hop.hr</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                        <button name="action_sync_hr" type="object" string="Đồng bộ Nhân sự" class="btn-primary"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <field name="nhan_vien_id"/>
+                        </group>
+                        <group>
+                            <field name="thong_tin_tai_chinh"/>
+                        </group>
+                        <notebook>
+                            <page string="Lịch sử Thanh toán">
+                                <field name="lich_su_thanh_toan" mode="tree">
+                                    <tree>
+                                        <field name="name"/>
+                                        <field name="hoa_don_id"/>
+                                        <field name="so_tien_thanh_toan"/>
+                                        <field name="ngay_thanh_toan"/>
+                                        <field name="phuong_thuc"/>
+                                    </tree>
+                                </field>
+                            </page>
+                            <page string="Tài sản Phụ trách">
+                                <field name="tai_san_phu_trach" mode="tree">
+                                    <tree>
+                                        <field name="name"/>
+                                        <field name="gia_tri"/>
+                                        <field name="tinh_trang"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_tich_hop_hr" model="ir.actions.act_window">
+            <field name="name">Tích hợp HR</field>
+            <field name="res_model">tich.hop.hr</field>
+            <field name="view_mode">tree,form</field>
+            <field name="domain">[('nhan_vien_id','!=',False)]</field>
+        </record>
+    </data>
+</odoo>
